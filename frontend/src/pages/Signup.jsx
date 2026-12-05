@@ -83,7 +83,7 @@ function Signup() {
       <div className="w-full max-w-md">
 
         <Link to="/" className="font-display text-2xl font-semibold text-forest">
-          MatruCare AI
+          HackathonHub
         </Link>
 
         <div className="mb-10 mt-12">

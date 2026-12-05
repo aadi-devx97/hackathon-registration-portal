@@ -62,7 +62,7 @@ function Login() {
 
         {/* Brand */}
         <Link to="/" className="font-display text-2xl font-semibold text-forest">
-          MatruCare AI
+          HackathonHub
         </Link>
 
         {/* Heading */}

@@ -47,7 +47,7 @@ function Prizes() {
 
         <div className="mt-14 flex items-center justify-between border-t border-sage/40 pt-5">
           <span className="text-xs tracking-widest text-sage">
-            MATRUCARE AI HACKATHON
+            HACKATHONHub | Hackathon 2026
           </span>
 
           <span className="font-display text-2xl">2026</span>

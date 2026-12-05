@@ -4,15 +4,15 @@ function Footer() {
   const socialLinks = [
     {
       name: 'Website',
-      url: 'https://matrucareai.online/',
+      url: 'https://aadi-jain-portfolio.netlify.app/',
     },
     {
       name: 'LinkedIn',
-      url: 'https://www.linkedin.com/company/matrucare-ai/',
+      url: 'https://www.linkedin.com/in/aadi-jain-a043782b8',
     },
     {
-      name: 'Instagram',
-      url: 'https://www.instagram.com/matrucareai/',
+      name: 'GitHub',
+      url: 'https://github.com/aadi-devx97/hackathon-registration-portal',
     },
   ]
 
@@ -24,7 +24,7 @@ function Footer() {
           {/* Brand */}
           <div>
             <h2 className="font-display text-3xl">
-              MatruCare AI
+              HackathonHub
             </h2>
 
             <p className="mt-4 max-w-xs text-sm leading-7 text-sage">
@@ -69,10 +69,10 @@ function Footer() {
             </h3>
 
             <a
-              href="mailto:matrucareai@gmail.com"
+              href="mailto:aadi.jain.x97@gmail.com"
               className="text-sm text-sage transition-colors hover:text-ivory"
             >
-              matrucareai@gmail.com
+              aadi.jain.x97@gmail.com
             </a>
 
             <div className="mt-7">
@@ -100,7 +100,7 @@ function Footer() {
         {/* Copyright */}
         <div className="mt-16 flex flex-col justify-between gap-4 border-t border-sage/30 pt-6 text-xs text-sage sm:flex-row">
           <p>
-            © {new Date().getFullYear()} MatruCare AI. All rights reserved.
+            © {new Date().getFullYear()} HackathonHub. All rights reserved.
           </p>
 
           <p>

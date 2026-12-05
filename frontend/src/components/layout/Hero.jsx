@@ -8,7 +8,7 @@ function Hero() {
     >
       <div className="max-w-xl">
         <p className="mb-6 text-sm font-semibold uppercase tracking-[0.2em] text-terracotta">
-          MatruCare AI Hackathon 2026
+          HackathonHub | Hackathon 2026
         </p>
 
         <h1 className="font-display text-5xl leading-tight text-forest md:text-6xl">

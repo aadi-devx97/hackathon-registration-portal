@@ -1,5 +1,5 @@
 
-# MatruCare AI — Hackathon Registration Portal
+# HackathonHub — Hackathon Registration Portal
 
 A full-stack MERN application that allows participants to create accounts, verify their email addresses using OTP, log in securely, and register for a hackathon.
 
@@ -112,7 +112,7 @@ SMTP_SECURE=false
 SMTP_USER=your_email@gmail.com
 SMTP_PASS=your_gmail_app_password
 
-EMAIL_FROM_NAME=MatruCare AI
+EMAIL_FROM_NAME=HackathonHub
 EMAIL_FROM_ADDRESS=your_email@gmail.com
 ```
 

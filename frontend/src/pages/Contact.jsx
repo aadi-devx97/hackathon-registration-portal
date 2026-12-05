@@ -86,7 +86,7 @@ function Contact() {
             to="/"
             className="font-display text-2xl font-semibold text-forest"
           >
-            MatruCare AI
+            HackathonHub
           </Link>
 
           <Link
@@ -125,7 +125,7 @@ function Contact() {
 
             <p className="mt-4 max-w-sm leading-7 text-muted">
               For questions and enquiries regarding the
-              MatruCare AI Hackathon, reach out to us.
+              HackathonHub's Hackathon, reach out to us.
             </p>
 
             <div className="mt-10">
@@ -134,10 +134,10 @@ function Contact() {
               </p>
 
               <a
-                href="mailto:matrucareai@gmail.com"
+                href="mailto:aadi.jain.x97@gmail.com"
                 className="mt-3 inline-block text-lg text-forest underline underline-offset-4"
               >
-                matrucareai@gmail.com
+                aadi.jain.x97@gmail.com
               </a>
             </div>
           </div>
